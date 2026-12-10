@@ -33,9 +33,7 @@
 #ifndef QT_GUI_CPP__GENERIC_PROXY_HPP_
 #define QT_GUI_CPP__GENERIC_PROXY_HPP_
 
-#include <QtCore/qobjectdefs.h>
-
-class QObject;
+#include <QObject>
 
 #define Q_ARG_OLD(type, data) QArgument<type>(#type, data)
 
@@ -45,7 +43,7 @@ namespace qt_gui_cpp
 class GenericProxy
 {
 public:
-  explicit GenericProxy(QObject * obj = nullptr);
+  explicit GenericProxy(QObject * obj = 0);
 
   QObject * proxiedObject();
 

@@ -50,7 +50,7 @@ class PluginBridge
 public:
   PluginBridge();
 
-  ~PluginBridge() override;
+  virtual ~PluginBridge();
 
   virtual bool load_plugin(
     PluginProvider * provider, const QString & plugin_id,

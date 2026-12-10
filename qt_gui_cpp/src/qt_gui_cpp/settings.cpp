@@ -102,10 +102,7 @@ bool Settings::contains(const QString & key) const
 
 void Settings::remove(const QString & key)
 {
-  bool rc = QMetaObject::invokeMethod(proxy_.proxiedObject(),
-                                    "remove",
-                                    Q_ARG(QString, key));
-
+  bool rc;
   if (!rc) {throw std::runtime_error("Settings::remove() invoke method failed");}
 }
 

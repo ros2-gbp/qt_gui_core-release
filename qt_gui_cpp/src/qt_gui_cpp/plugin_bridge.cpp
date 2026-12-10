@@ -35,6 +35,8 @@
 #include <qt_gui_cpp/plugin_context.hpp>
 #include <qt_gui_cpp/plugin_provider.hpp>
 
+#include <QEvent>
+
 namespace qt_gui_cpp
 {
 
@@ -42,8 +44,8 @@ PluginBridge::~PluginBridge() = default;
 
 PluginBridge::PluginBridge()
 : QObject()
-  , provider_(nullptr)
-  , plugin_(nullptr)
+  , provider_(0)
+  , plugin_(0)
 {
   setObjectName("PluginBridge");
 }
@@ -58,14 +60,14 @@ bool PluginBridge::load_plugin(
   if (plugin_) {
     plugin_->installEventFilter(this);
   }
-  return plugin_ != nullptr;
+  return plugin_ != 0;
 }
 
 void PluginBridge::unload_plugin()
 {
   qDebug("PluginBridge::unload_plugin()");
   provider_->unload_plugin(plugin_);
-  plugin_ = nullptr;
+  plugin_ = 0;
 }
 
 bool PluginBridge::has_configuration() const
