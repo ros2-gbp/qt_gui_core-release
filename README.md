@@ -1,3 +1,32 @@
+## qt_gui_core (rolling) - 3.0.5-1
+
+The packages in the `qt_gui_core` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --rosdistro rolling qt_gui_core --override-release-repository-push-url https://github.com/ros2-gbp/qt_gui_core-release.git -y --no-web` on `Fri, 11 Dec 2026 16:31:42 -0000`
+
+These packages were released:
+- `qt_dotgraph`
+- `qt_gui`
+- `qt_gui_app`
+- `qt_gui_core`
+- `qt_gui_cpp`
+- `qt_gui_py_common`
+
+Version of package(s) in repository `qt_gui_core`:
+
+- upstream repository: https://github.com/ros-visualization/qt_gui_core.git
+- release repository: https://github.com/ros2-gbp/qt_gui_core-release.git
+- rosdistro version: `3.0.4-1`
+- old version: `3.0.4-1`
+- new version: `3.0.5-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## qt_gui_core (lyrical) - 2.11.2-1
 
 The packages in the `qt_gui_core` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical --track lyrical --non-interactive --no-web qt_gui_core` on `Thu, 10 Dec 2026 20:56:37 -0000`
