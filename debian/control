@@ -1,0 +1,13 @@
+Source: ros-rolling-qt-gui
+Section: misc
+Priority: optional
+Maintainer: "Dirk Thomas" <dthomas@osrfoundation.org>
+Build-Depends: debhelper (>= 9.0.0), python3-pytest <!nocheck>, ros-rolling-ament-flake8 <!nocheck>, ros-rolling-ament-pep257 <!nocheck>, ros-rolling-ament-xmllint <!nocheck>, ros-rolling-ros-workspace, python3-all, python3-setuptools, dh-python
+Homepage: http://ros.org/wiki/qt_gui
+Standards-Version: 3.9.2
+
+Package: ros-rolling-qt-gui
+Architecture: any
+Depends: ${python3:Depends}, ${misc:Depends}, python3-catkin-pkg-modules, ros-rolling-ament-index-python, ros-rolling-python-qt-binding, ros-rolling-tango-icons-vendor, ros-rolling-ros-workspace
+Description: qt_gui provides the infrastructure for an integrated graphical user interface based on Qt.
+ It is extensible with Python- and C++-based plugins (implemented in separate packages) which can contribute arbitrary widgets. It requires either PyQt6 or PySide6 bindings.
