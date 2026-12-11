@@ -1,0 +1,12 @@
+Source: ros-rolling-qt-gui-py-common
+Section: misc
+Priority: optional
+Maintainer: "Dorian Scholz" <scholz@sim.tu-darmstadt.de>
+Build-Depends: debhelper (>= 9.0.0), python3-pytest <!nocheck>, ros-rolling-ament-flake8 <!nocheck>, ros-rolling-ament-pep257 <!nocheck>, ros-rolling-ament-xmllint <!nocheck>, ros-rolling-ros-workspace, python3-all, python3-setuptools, dh-python
+Homepage: http://ros.org/wiki/qt_gui_py_common
+Standards-Version: 3.9.2
+
+Package: ros-rolling-qt-gui-py-common
+Architecture: any
+Depends: ${python3:Depends}, ${misc:Depends}, ros-rolling-ament-index-python, ros-rolling-python-qt-binding, ros-rolling-ros-workspace
+Description: qt_gui_py_common provides common functionality for GUI plugins written in Python.
