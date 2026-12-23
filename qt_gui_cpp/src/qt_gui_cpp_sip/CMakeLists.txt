@@ -1,9 +1,6 @@
 set(qt_gui_cpp_HDRS_DIR ${CMAKE_CURRENT_SOURCE_DIR}/../../include/qt_gui_cpp)
 
-set(qt_gui_cpp_sip "qt_gui_cpp.sip")
-if(${qt_gui_cpp_USE_QT_MAJOR_VERSION} GREATER "5")
-  set(qt_gui_cpp_sip "qt_gui_cpp_6.sip")
-endif()
+set(qt_gui_cpp_sip "qt_gui_cpp_6.sip")
 
 set(qt_gui_cpp_sip_DEPENDENT_FILES
   composite_plugin_provider.sip
@@ -34,7 +31,7 @@ set(qt_gui_cpp_sip_DEPENDENT_FILES
 
 # maintain context for different named target
 set(qt_gui_cpp_sip_INCLUDE_DIRS ${qt_gui_cpp_INCLUDE_DIRS} "${CMAKE_CURRENT_SOURCE_DIR}/../../include")
-set(qt_gui_cpp_sip_LIBRARY_DIRS ${qt_gui_cpp_LIBRARY_DIRS} lib)
+set(qt_gui_cpp_sip_LIBRARY_DIRS ${qt_gui_cpp_LIBRARY_DIRS})
 set(qt_gui_cpp_sip_LDFLAGS_OTHER ${qt_gui_cpp_LDFLAGS_OTHER})
 
 ament_get_recursive_properties(deps_include_dirs deps_libraries pluginlib::pluginlib)
