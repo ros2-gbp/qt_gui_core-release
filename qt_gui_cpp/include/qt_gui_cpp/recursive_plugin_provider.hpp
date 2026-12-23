@@ -51,9 +51,9 @@ public:
 
   virtual ~RecursivePluginProvider();
 
-  QMultiMap<QString, QString> discover(QObject * discovery_data) override;
+  virtual QMultiMap<QString, QString> discover(QObject * discovery_data);
 
-  void shutdown() override;
+  virtual void shutdown();
 
 private:
   RosPluginlibPluginProvider_ForPluginProviders * plugin_provider_;

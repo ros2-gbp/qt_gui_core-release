@@ -38,12 +38,11 @@
 #include <QSet>
 #include <QString>
 
+#include "plugin_descriptor.hpp"
 #include "plugin_provider.hpp"
 
 namespace qt_gui_cpp
 {
-
-class PluginDescriptor;
 
 class CompositePluginProvider
   : public PluginProvider
@@ -59,15 +58,15 @@ public:
    */
   virtual void set_plugin_providers(const QList<PluginProvider *> & plugin_providers);
 
-  QList<PluginDescriptor *> discover_descriptors(QObject * discovery_data) override;
+  virtual QList<PluginDescriptor *> discover_descriptors(QObject * discovery_data);
 
-  void * load(const QString & plugin_id, PluginContext * plugin_context) override;
+  virtual void * load(const QString & plugin_id, PluginContext * plugin_context);
 
-  Plugin * load_plugin(const QString & plugin_id, PluginContext * plugin_context) override;
+  virtual Plugin * load_plugin(const QString & plugin_id, PluginContext * plugin_context);
 
-  void unload(void * plugin_instance) override;
+  virtual void unload(void * plugin_instance);
 
-  void shutdown() override;
+  virtual void shutdown();
 
 private:
   QList<PluginProvider *> plugin_providers_;

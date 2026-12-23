@@ -2,45 +2,30 @@
 Changelog for package qt_gui
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-3.0.5 (2026-12-11)
-------------------
-* Rediscover plugins when the ament search paths change (`#358 <https://github.com/ros-visualization/qt_gui_core/issues/358>`_)
-  Plugins are discovered through the ament index, but the cached discovery
-  data was only invalidated by age or --force-discover.  After sourcing a
-  different workspace, plugins from it would not show up until the cache
-  expired, and cached plugin paths could point into a workspace that is no
-  longer in use.  Store the ament search paths the data was discovered
-  with, and discover again when they differ.
-  The search paths are taken from ament_index_python rather than read
-  from AMENT_PREFIX_PATH directly, so that the comparison matches what
-  plugin discovery itself uses.
-  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
-* Added missing dependencies (`#349 <https://github.com/ros-visualization/qt_gui_core/issues/349>`_)
-* Contributors: Alejandro Hernández Cordero, Chris Lalancette
-
-3.0.4 (2026-10-22)
-------------------
-* Shut down plugin providers before returning from list modes (`#348 <https://github.com/ros-visualization/qt_gui_core//issues/348>`_)
-* Contributors: Maurice Alexander Purnawan
-
-3.0.3 (2026-09-04)
-------------------
-* Removed Qt5 (`#345 <https://github.com/ros-visualization/qt_gui_core/issues/345>`_)
-* Contributors: Alejandro Hernández Cordero
-
-3.0.2 (2026-07-09)
-------------------
-
-3.0.1 (2026-06-18)
-------------------
-* Removed dead code, Python 2 to 3 modernization and other fixes (`#333 <https://github.com/ros-visualization/qt_gui_core/issues/333>`_)
-* Removed Python2 references (`#336 <https://github.com/ros-visualization/qt_gui_core/issues/336>`_)
-* Contributors: Alejandro Hernández Cordero
-
-3.0.0 (2026-05-06)
+2.11.3 (2026-12-23)
 -------------------
-* More qt6 fixes (`#334 <https://github.com/ros-visualization/qt_gui_core/issues/334>`_)
-* Contributors: Alejandro Hernández Cordero
+* Serialize Qt6 enum.Enum values when exporting perspectives (`#362 <https://github.com/ros-visualization/qt_gui_core/issues/362>`_) (`#366 <https://github.com/ros-visualization/qt_gui_core/issues/366>`_)
+  (cherry picked from commit f6c83bce40403453754f40aced885e9ac27ab375)
+  Co-authored-by: Adrian Brandemuehl <abrandemuehl@theaiinstitute.com>
+* Contributors: mergify[bot]
+
+2.11.2 (2026-12-10)
+-------------------
+* Rediscover plugins when the ament search paths change (`#358 <https://github.com/ros-visualization/qt_gui_core/issues/358>`_) (`#359 <https://github.com/ros-visualization/qt_gui_core/issues/359>`_)
+* Contributors: mergify[bot]
+
+2.11.1 (2026-06-18)
+-------------------
+* Removed dead code, Python 2 to 3 modernization and other fixes (`#333 <https://github.com/ros-visualization/qt_gui_core/issues/333>`_) (`#338 <https://github.com/ros-visualization/qt_gui_core/issues/338>`_)
+* Removed Python2 references (`#336 <https://github.com/ros-visualization/qt_gui_core/issues/336>`_) (`#337 <https://github.com/ros-visualization/qt_gui_core/issues/337>`_)
+* Contributors: mergify[bot]
+
+2.11.0 (2026-05-06)
+-------------------
+* More qt6 fixes (`#334 <https://github.com/ros-visualization/qt_gui_core/issues/334>`_) (`#335 <https://github.com/ros-visualization/qt_gui_core/issues/335>`_)
+  (cherry picked from commit 62f29544c4061006f9c09c3dfa4bf2895e8126e0)
+  Co-authored-by: Alejandro Hernández Cordero <ahcorde@gmail.com>
+* Contributors: mergify[bot]
 
 2.10.7 (2026-04-27)
 -------------------
