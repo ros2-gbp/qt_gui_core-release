@@ -2,6 +2,9 @@
 Changelog for package qt_gui_app
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+3.0.6 (2026-12-23)
+------------------
+
 3.0.5 (2026-12-11)
 ------------------
 * Added missing dependencies (`#349 <https://github.com/ros-visualization/qt_gui_core/issues/349>`_)
